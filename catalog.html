@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет-магазин</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            min-height: 100vh;
+        }
+        .sidebar {
+            background-color: #343a40;
+            color: white;
+            width: 200px;
+            min-height: 100vh;
+            padding: 20px 0;
+        }
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 15px 20px;
+            border-bottom: 1px solid #495057;
+        }
+        .sidebar a:hover {
+            background-color: #495057;
+        }
+        .content {
+            flex-grow: 1;
+            padding: 20px;
+        }
+        .card {
+            border: 1px solid #dee2e6;
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #0d6efd;
+        }
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .feature-list li {
+            padding: 5px 0;
+        }
+        .category-card {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: inherit;
+        }
+        .category-card:hover {
+            background-color: #f8f9fa;
+        }
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Простое боковое меню -->
+    <div class="sidebar">
+        <div class="text-center mb-4">
+            <h5>Меню</h5>
+        </div>
+        <a href="#">Главная</a>
+        <a href="#">Каталог</a>
+        <a href="#">Заказ</a>
+        <a href="#">Контакты</a>
+    </div>
+
+    <!-- Основной контент -->
+    <div class="content">
+        <h1 class="mb-4">Каталог</h1>
+
+        <div class="row">
+            <!-- Категория 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <a href="#" class="category-card">
+                        <div class="text-center">
+                            <h4>Программы</h4>
+                            <p class="text-muted">Программное обеспечение</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Категория 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <a href="#" class="category-card">
+                        <div class="text-center">
+                            <h4>Компьютеры</h4>
+                            <p class="text-muted">Компьютерная техника</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Категория 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <a href="#" class="category-card">
+                        <div class="text-center">
+                            <h4>Телефоны</h4>
+                            <p class="text-muted">Смартфоны и телефоны</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Категория 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <a href="#" class="category-card">
+                        <div class="text-center">
+                            <h4>Аксессуары</h4>
+                            <p class="text-muted">Аксессуары и комплектующие</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Пример товаров в категории -->
+        <h2 class="mt-5 mb-4">Популярные товары</h2>
+        <div class="row">
+            <!-- Товар 1 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Базовый пакет</h5>
+                        <h2 class="price">$100</h2>
+                        <ul class="feature-list mt-3">
+                            <li>10 пользователей</li>
+                            <li>2 ГБ хранилища</li>
+                            <li>Поддержка по email</li>
+                            <li>Доступ к справочному центру</li>
+                        </ul>
+                        <button class="btn btn-primary w-100 mt-3">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Товар 2 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Стандартный пакет</h5>
+                        <h2 class="price">$150</h2>
+                        <ul class="feature-list mt-3">
+                            <li>15 пользователей</li>
+                            <li>5 ГБ хранилища</li>
+                            <li>Приоритетная поддержка</li>
+                            <li>Расширенная аналитика</li>
+                        </ul>
+                        <button class="btn btn-primary w-100 mt-3">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Товар 3 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Профессиональный пакет</h5>
+                        <h2 class="price">$200</h2>
+                        <ul class="feature-list mt-3">
+                            <li>20 пользователей</li>
+                            <li>10 ГБ хранилища</li>
+                            <li>Телефонная поддержка</li>
+                            <li>Персональный менеджер</li>
+                        </ul>
+                        <button class="btn btn-primary w-100 mt-3">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
